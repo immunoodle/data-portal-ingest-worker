@@ -1,8 +1,8 @@
-celery[redis]
+celery[redis]==5.3.4
 pandas==1.5.3
-SQLAlchemy
-python-dotenv
+SQLAlchemy==2.0.20
+python-dotenv==1.0.0
 psycopg2==2.9.5
-cerberus
-openpyxl
-numpy
+cerberus==1.3.5
+openpyxl==3.1.2
+numpy==1.25.2
